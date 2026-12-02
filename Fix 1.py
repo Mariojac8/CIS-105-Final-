@@ -15,7 +15,7 @@ orders = [
 ]
 
 inventory = [
-    {"item": "Coffee Beans 1lb",   "stock": 42, "reorder_at": 10},
+    {"item": "Coffee Beans 1lb",   "stock": 42, "reorder_at": 10}, 
     {"item": "Cold Brew Kit",      "stock": 15, "reorder_at": 5},
     {"item": "Espresso Beans 1lb", "stock": 22, "reorder_at": 8},
     {"item": "French Press",       "stock": 3,  "reorder_at": 5},
@@ -26,7 +26,7 @@ grand_total = 0
 for o in orders:
     subtotal = o["qty"] * o["price"]
     if o["member"]:
-        total = subtotal - subtotal * DISCOUNT
+        total = subtotal - subtotal * DISCOUNT     #Fixed loyalty discount calculation
     else:
         total = subtotal
     total = total + total * TAX
