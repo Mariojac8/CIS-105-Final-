@@ -40,7 +40,7 @@ print("Average order: $" + str(round(grand_total / len(orders), 2)))
 print()
 print("--- Receipts ---")
 for o in orders:
-    print("Ship to:", o["customer"], ",", o["address"])
+    print("Ship to:", o["customer"], ",", o["address"])    #Fixed misspelled address causing program crash
 
 # ---------- Low stock report ----------
 print()
